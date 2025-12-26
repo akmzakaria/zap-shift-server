@@ -1,0 +1,4 @@
+.env
+node_modules
+.vercel
+zap-shift-akm-firebase-adminsdk.json
